@@ -1,19 +1,35 @@
 package in.jsp;
 
 public class Employee {
-   String name;
-   double salary;
-   public String getName() {
-	return name;
-   }
-   public void setName(String name) {
-	this.name = name;
-   }
-   public double getSalary() {
-	return salary;
-   }
-   public void setSalary(double salary) {
-	this.salary = salary;
-   }
-   
+	private Integer id;
+	private String name;
+	private String dept;
+	private double salary;
+	public Integer getId() {
+		return id;
+	}
+	public void setId(Integer id) {
+		this.id = id;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getDept() {
+		return dept;
+	}
+	public void setDept(String dept) {
+		this.dept = dept;
+	}
+	public double getSalary() {
+		return salary;
+	}
+	public void setSalary(double salary) {
+		this.salary = salary;
+	}
+
+
+
 }
