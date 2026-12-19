@@ -20,6 +20,8 @@
   </properties>
 
   <dependencies>
+  <!-- Source: https://mvnrepository.com/artifact/org.hibernate/hibernate-core -->
+
    <dependency>
     <groupId>jakarta.servlet</groupId>
     <artifactId>jakarta.servlet-api</artifactId>
