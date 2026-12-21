@@ -49,7 +49,7 @@ public class EmployeeController {
 	}
 	@GetMapping("/insertEmployee")
 	public String insertEmployee() {
-		return "form.jsp";
+		return "form"; 
 	}
 
 //	@GetMapping("/employee")
@@ -77,9 +77,9 @@ public class EmployeeController {
 		EntityTransaction et = em.getTransaction();
 		et.begin();
 		em.persist(e);
-		et.commit();
+		et.commit(); 
 		model.addAttribute("message","Record Inserted Successfully");
-		return "result.jsp";			
+		return "result";			
 		
 	}
 }
